@@ -6,6 +6,7 @@ import { FormProvider } from '@/context/form-context';
 import { AdminAuthProvider } from '@/context/admin-auth-context';
 import { PwaProvider } from '@/context/pwa-context';
 import { PwaInstallPrompt } from '@/components/pwa/pwa-install-prompt';
+import { DeployStatusBanner } from '@/components/system/deploy-status-banner';
 
 const vazirmatn = Vazirmatn({
   subsets: ['arabic', 'latin'],
@@ -75,6 +76,7 @@ export default function RootLayout({
             <FormProvider>
               {children}
               <PwaInstallPrompt />
+              <DeployStatusBanner />
             </FormProvider>
           </AdminAuthProvider>
         </PwaProvider>
